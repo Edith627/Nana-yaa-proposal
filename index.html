@@ -1,0 +1,236 @@
+!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Special Question for Nana Yaa ❤️</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  font-family: Georgia, serif;
+
+  background: linear-gradient(135deg,#ffe4ec,#fff5f7,#f9d5e1);
+
+  color: #74223d;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 22px;
+
+}
+
+.card {
+
+  background: white;
+
+  width: 100%;
+
+  max-width: 440px;
+
+  padding: 30px 23px;
+
+  border-radius: 22px;
+
+  text-align: center;
+
+  box-shadow: 0 12px 40px #a43d5c25;
+
+}
+
+h1 { color: #b52e59; }
+
+p { line-height: 1.7; }
+
+input, textarea, select {
+
+  width: 100%;
+
+  padding: 13px;
+
+  margin: 9px 0;
+
+  border: 1px solid #edb7c8;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  background: #fffafd;
+
+}
+
+button {
+
+  background: #c02d5a;
+
+  color: white;
+
+  border: 0;
+
+  padding: 14px 22px;
+
+  border-radius: 25px;
+
+  font-size: 16px;
+
+  margin-top: 15px;
+
+  cursor: pointer;
+
+}
+
+.hidden { display: none; }
+
+.heart { font-size: 45px; }
+
+.letter { text-align: left; line-height: 1.9; }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card" id="welcome">
+
+  <div class="heart">💌</div>
+
+  <h1>Hello, Nana Yaa ❤️</h1>
+
+  <p>I have prepared something special for you.</p>
+
+  <p>Before you discover the surprise, I would love you to answer a few little questions.</p>
+
+  <button onclick="showForm()">Let's begin ❤️</button>
+
+</div>
+
+<div class="card hidden" id="form">
+
+  <h1>A Few Questions 🌹</h1>
+
+  <form id="questions">
+
+    <input id="name" placeholder="What is your name?" required>
+
+    <select id="thought" required>
+
+      <option value="">What was your first impression of me?</option>
+
+      <option>He seems nice 😊</option>
+
+      <option>He is interesting ❤️</option>
+
+      <option>I am still getting to know him</option>
+
+    </select>
+
+    <select id="moments" required>
+
+      <option value="">Do you enjoy our moments together?</option>
+
+      <option>Yes ❤️</option>
+
+      <option>Sometimes 😊</option>
+
+      <option>I'm still figuring that out</option>
+
+    </select>
+
+    <textarea id="message" placeholder="Anything you would like me to know? (Optional)"></textarea>
+
+    <button type="submit">Submit & see your surprise 💕</button>
+
+  </form>
+
+</div>
+
+<div class="card hidden" id="proposal">
+
+  <div class="heart">❤️🌹❤️</div>
+
+  <h1>My Dearest Nana Yaa</h1>
+
+  <div class="letter">
+
+    <p>Sometimes, you meet someone unexpectedly, and before you realise it, they become someone you can't stop thinking about.</p>
+
+    <p>I still remember the first day I set my eyes on you at the hostel. Something about you caught my attention. Your beauty, your smile and your kindness made me want to know you beyond just being someone I see around.</p>
+
+    <p>I never knew that a simple meeting would lead to the moments we have shared. Watching movies, laughing, talking and spending time together have become special memories to me.</p>
+
+    <p>Nana Yaa, I genuinely admire you. You are beautiful, kind and someone I would love to know more deeply.</p>
+
+    <p>I don't want to assume how you feel or put pressure on you. I simply want to be honest about my feelings and give us the opportunity to build something meaningful, if that's what you want too.</p>
+
+    <p>So, I have one special question for you:</p>
+
+  </div>
+
+  <h2>Will you be my girlfriend? 🥹❤️</h2>
+
+  <button onclick="answer('Yes ❤️')">Yes ❤️</button>
+
+  <button onclick="answer('I need more time 😊')">I need more time 😊</button>
+
+  <button onclick="answer('Not right now')">Not right now</button>
+
+  <p id="response"></p>
+
+  <p>With genuine feelings,<br>Someone who truly admires you. ❤️</p>
+
+</div>
+
+<script>
+
+function showForm() {
+
+  document.getElementById('welcome').classList.add('hidden');
+
+  document.getElementById('form').classList.remove('hidden');
+
+}
+
+document.getElementById('questions').addEventListener('submit', function(e) {
+
+  e.preventDefault();
+
+  document.getElementById('form').classList.add('hidden');
+
+  document.getElementById('proposal').classList.remove('hidden');
+
+});
+
+function answer(choice) {
+
+  document.getElementById('response').textContent =
+
+    choice === 'Yes ❤️'
+
+    ? 'Thank you for being honest! ❤️ Let’s talk about what this means for both of us.'
+
+    : 'Thank you for being honest with me. I respect your feelings. ❤️';
+    }
+
+</script>
+
+</body>
+
+</html>
